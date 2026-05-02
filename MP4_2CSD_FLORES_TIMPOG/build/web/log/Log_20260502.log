@@ -1,0 +1,466 @@
+May 02, 2026 1:48:48 AM util.AppLogger info
+INFO: [LOGIN_START] Login attempt received.
+May 02, 2026 1:48:48 AM util.AppLogger info
+INFO: [CAPTCHA_PASSED] CAPTCHA validated successfully.
+May 02, 2026 1:48:48 AM util.AppLogger info
+INFO: [DB_LOOKUP] Querying DB for username: RJON
+May 02, 2026 1:48:48 AM util.AppLogger info
+INFO: [DECRYPT_SUCCESS] Password decrypted successfully.
+May 02, 2026 1:48:48 AM util.AppLogger info
+INFO: [LOGIN_SUCCESS] User 'RJON' authenticated successfully. Role: admin
+May 02, 2026 1:48:48 AM util.AppLogger info
+INFO: [LOGIN_END] Login process complete.
+May 02, 2026 1:57:17 AM util.AppLogger info
+INFO: [LOGIN_START] Login attempt received.
+May 02, 2026 1:57:17 AM util.AppLogger info
+INFO: [CAPTCHA_PASSED] CAPTCHA validated successfully.
+May 02, 2026 1:57:17 AM util.AppLogger info
+INFO: [DB_LOOKUP] Querying DB for username: RJON
+May 02, 2026 1:57:17 AM util.AppLogger info
+INFO: [DECRYPT_SUCCESS] Password decrypted successfully.
+May 02, 2026 1:57:17 AM util.AppLogger info
+INFO: [LOGIN_SUCCESS] User 'RJON' authenticated successfully. Role: admin
+May 02, 2026 1:57:17 AM util.AppLogger info
+INFO: [LOGIN_END] Login process complete.
+May 02, 2026 1:59:37 AM util.AppLogger info
+INFO: [LOGIN_START] Login attempt received.
+May 02, 2026 1:59:37 AM util.AppLogger info
+INFO: [CAPTCHA_PASSED] CAPTCHA validated successfully.
+May 02, 2026 1:59:37 AM util.AppLogger info
+INFO: [DB_LOOKUP] Querying DB for username: RJON
+May 02, 2026 1:59:37 AM util.AppLogger info
+INFO: [DECRYPT_SUCCESS] Password decrypted successfully.
+May 02, 2026 1:59:37 AM util.AppLogger info
+INFO: [LOGIN_SUCCESS] User 'RJON' authenticated successfully. Role: admin
+May 02, 2026 1:59:37 AM util.AppLogger info
+INFO: [LOGIN_END] Login process complete.
+May 02, 2026 2:00:44 AM util.AppLogger info
+INFO: [LOGIN_START] Login attempt received.
+May 02, 2026 2:00:44 AM util.AppLogger info
+INFO: [CAPTCHA_PASSED] CAPTCHA validated successfully.
+May 02, 2026 2:00:44 AM util.AppLogger info
+INFO: [DB_LOOKUP] Querying DB for username: RJON
+May 02, 2026 2:00:44 AM util.AppLogger info
+INFO: [DECRYPT_SUCCESS] Password decrypted successfully.
+May 02, 2026 2:00:44 AM util.AppLogger info
+INFO: [LOGIN_SUCCESS] User 'RJON' authenticated successfully. Role: admin
+May 02, 2026 2:00:44 AM util.AppLogger info
+INFO: [LOGIN_END] Login process complete.
+May 02, 2026 2:02:20 AM util.AppLogger info
+INFO: [LOGIN_START] Login attempt received.
+May 02, 2026 2:02:20 AM util.AppLogger info
+INFO: [CAPTCHA_PASSED] CAPTCHA validated successfully.
+May 02, 2026 2:02:20 AM util.AppLogger info
+INFO: [DB_LOOKUP] Querying DB for username: RJON
+May 02, 2026 2:02:20 AM util.AppLogger info
+INFO: [DECRYPT_SUCCESS] Password decrypted successfully.
+May 02, 2026 2:02:20 AM util.AppLogger info
+INFO: [LOGIN_SUCCESS] User 'RJON' authenticated successfully. Role: admin
+May 02, 2026 2:02:20 AM util.AppLogger info
+INFO: [LOGIN_END] Login process complete.
+May 02, 2026 2:03:53 AM util.AppLogger info
+INFO: [LOGIN_START] Login attempt received.
+May 02, 2026 2:03:53 AM util.AppLogger info
+INFO: [CAPTCHA_PASSED] CAPTCHA validated successfully.
+May 02, 2026 2:03:53 AM util.AppLogger info
+INFO: [DB_LOOKUP] Querying DB for username: RJON
+May 02, 2026 2:03:53 AM util.AppLogger info
+INFO: [DECRYPT_SUCCESS] Password decrypted successfully.
+May 02, 2026 2:03:53 AM util.AppLogger info
+INFO: [LOGIN_SUCCESS] User 'RJON' authenticated successfully. Role: admin
+May 02, 2026 2:03:53 AM util.AppLogger info
+INFO: [LOGIN_END] Login process complete.
+May 02, 2026 2:04:22 AM util.AppLogger info
+INFO: [LOGIN_START] Login attempt received.
+May 02, 2026 2:04:22 AM util.AppLogger info
+INFO: [CAPTCHA_PASSED] CAPTCHA validated successfully.
+May 02, 2026 2:04:22 AM util.AppLogger info
+INFO: [DB_LOOKUP] Querying DB for username: test
+May 02, 2026 2:04:22 AM util.AppLogger info
+INFO: [DECRYPT_SUCCESS] Password decrypted successfully.
+May 02, 2026 2:04:22 AM util.AppLogger warn
+WARNING: [AUTH_FAILED] Incorrect password for user: test
+May 02, 2026 2:04:35 AM util.AppLogger info
+INFO: [LOGIN_START] Login attempt received.
+May 02, 2026 2:04:35 AM util.AppLogger info
+INFO: [CAPTCHA_PASSED] CAPTCHA validated successfully.
+May 02, 2026 2:04:35 AM util.AppLogger info
+INFO: [DB_LOOKUP] Querying DB for username: test
+May 02, 2026 2:04:35 AM util.AppLogger info
+INFO: [DECRYPT_SUCCESS] Password decrypted successfully.
+May 02, 2026 2:04:35 AM util.AppLogger warn
+WARNING: [AUTH_FAILED] Incorrect password for user: test
+May 02, 2026 2:04:48 AM util.AppLogger info
+INFO: [LOGIN_START] Login attempt received.
+May 02, 2026 2:04:48 AM util.AppLogger warn
+WARNING: [CAPTCHA_FAILED] CAPTCHA failed. Attempt 1/3. Retrying.
+May 02, 2026 2:05:01 AM util.AppLogger info
+INFO: [LOGIN_START] Login attempt received.
+May 02, 2026 2:05:01 AM util.AppLogger info
+INFO: [CAPTCHA_PASSED] CAPTCHA validated successfully.
+May 02, 2026 2:05:01 AM util.AppLogger info
+INFO: [DB_LOOKUP] Querying DB for username: RJON
+May 02, 2026 2:05:01 AM util.AppLogger info
+INFO: [DECRYPT_SUCCESS] Password decrypted successfully.
+May 02, 2026 2:05:01 AM util.AppLogger info
+INFO: [LOGIN_SUCCESS] User 'RJON' authenticated successfully. Role: admin
+May 02, 2026 2:05:01 AM util.AppLogger info
+INFO: [LOGIN_END] Login process complete.
+May 02, 2026 2:05:16 AM util.AppLogger info
+INFO: [LOGIN_START] Login attempt received.
+May 02, 2026 2:05:16 AM util.AppLogger info
+INFO: [CAPTCHA_PASSED] CAPTCHA validated successfully.
+May 02, 2026 2:05:16 AM util.AppLogger info
+INFO: [DB_LOOKUP] Querying DB for username: test
+May 02, 2026 2:05:16 AM util.AppLogger info
+INFO: [DECRYPT_SUCCESS] Password decrypted successfully.
+May 02, 2026 2:05:16 AM util.AppLogger info
+INFO: [LOGIN_SUCCESS] User 'test' authenticated successfully. Role: guest
+May 02, 2026 2:05:16 AM util.AppLogger info
+INFO: [LOGIN_END] Login process complete.
+May 02, 2026 2:08:53 AM util.AppLogger info
+INFO: [LOGIN_START] Login attempt received.
+May 02, 2026 2:08:53 AM util.AppLogger warn
+WARNING: [CAPTCHA_FAILED] CAPTCHA failed. Attempt 1/3. Retrying.
+May 02, 2026 2:09:04 AM util.AppLogger info
+INFO: [LOGIN_START] Login attempt received.
+May 02, 2026 2:09:04 AM util.AppLogger info
+INFO: [CAPTCHA_PASSED] CAPTCHA validated successfully.
+May 02, 2026 2:09:04 AM util.AppLogger info
+INFO: [DB_LOOKUP] Querying DB for username: test
+May 02, 2026 2:09:04 AM util.AppLogger info
+INFO: [DECRYPT_SUCCESS] Password decrypted successfully.
+May 02, 2026 2:09:04 AM util.AppLogger info
+INFO: [LOGIN_SUCCESS] User 'test' authenticated successfully. Role: guest
+May 02, 2026 2:09:04 AM util.AppLogger info
+INFO: [LOGIN_END] Login process complete.
+May 02, 2026 2:12:47 AM util.AppLogger info
+INFO: [LOGIN_START] Login attempt received.
+May 02, 2026 2:12:47 AM util.AppLogger info
+INFO: [CAPTCHA_PASSED] CAPTCHA validated successfully.
+May 02, 2026 2:12:47 AM util.AppLogger info
+INFO: [DB_LOOKUP] Querying DB for username: test
+May 02, 2026 2:12:47 AM util.AppLogger info
+INFO: [DECRYPT_SUCCESS] Password decrypted successfully.
+May 02, 2026 2:12:47 AM util.AppLogger info
+INFO: [LOGIN_SUCCESS] User 'test' authenticated successfully. Role: guest
+May 02, 2026 2:12:47 AM util.AppLogger info
+INFO: [LOGIN_END] Login process complete.
+May 02, 2026 2:13:03 AM util.AppLogger info
+INFO: [LOGIN_START] Login attempt received.
+May 02, 2026 2:13:03 AM util.AppLogger info
+INFO: [CAPTCHA_PASSED] CAPTCHA validated successfully.
+May 02, 2026 2:13:03 AM util.AppLogger info
+INFO: [DB_LOOKUP] Querying DB for username: RJON
+May 02, 2026 2:13:03 AM util.AppLogger info
+INFO: [DECRYPT_SUCCESS] Password decrypted successfully.
+May 02, 2026 2:13:03 AM util.AppLogger info
+INFO: [LOGIN_SUCCESS] User 'RJON' authenticated successfully. Role: admin
+May 02, 2026 2:13:03 AM util.AppLogger info
+INFO: [LOGIN_END] Login process complete.
+May 02, 2026 2:17:23 AM util.AppLogger info
+INFO: [LOGIN_START] Login attempt received.
+May 02, 2026 2:17:23 AM util.AppLogger info
+INFO: [CAPTCHA_PASSED] CAPTCHA validated successfully.
+May 02, 2026 2:17:23 AM util.AppLogger info
+INFO: [DB_LOOKUP] Querying DB for username: test
+May 02, 2026 2:17:23 AM util.AppLogger info
+INFO: [DECRYPT_SUCCESS] Password decrypted successfully.
+May 02, 2026 2:17:23 AM util.AppLogger info
+INFO: [LOGIN_SUCCESS] User 'test' authenticated successfully. Role: guest
+May 02, 2026 2:17:23 AM util.AppLogger info
+INFO: [LOGIN_END] Login process complete.
+May 02, 2026 2:18:21 AM util.AppLogger info
+INFO: [LOGIN_START] Login attempt received.
+May 02, 2026 2:18:21 AM util.AppLogger info
+INFO: [CAPTCHA_PASSED] CAPTCHA validated successfully.
+May 02, 2026 2:18:21 AM util.AppLogger info
+INFO: [DB_LOOKUP] Querying DB for username: test
+May 02, 2026 2:18:21 AM util.AppLogger info
+INFO: [DECRYPT_SUCCESS] Password decrypted successfully.
+May 02, 2026 2:18:21 AM util.AppLogger info
+INFO: [LOGIN_SUCCESS] User 'test' authenticated successfully. Role: guest
+May 02, 2026 2:18:21 AM util.AppLogger info
+INFO: [LOGIN_END] Login process complete.
+May 02, 2026 2:19:17 AM util.AppLogger info
+INFO: [LOGIN_START] Login attempt received.
+May 02, 2026 2:19:17 AM util.AppLogger info
+INFO: [CAPTCHA_PASSED] CAPTCHA validated successfully.
+May 02, 2026 2:19:17 AM util.AppLogger info
+INFO: [DB_LOOKUP] Querying DB for username: RJON
+May 02, 2026 2:19:17 AM util.AppLogger info
+INFO: [DECRYPT_SUCCESS] Password decrypted successfully.
+May 02, 2026 2:19:17 AM util.AppLogger info
+INFO: [LOGIN_SUCCESS] User 'RJON' authenticated successfully. Role: admin
+May 02, 2026 2:19:17 AM util.AppLogger info
+INFO: [LOGIN_END] Login process complete.
+May 02, 2026 2:24:30 AM util.AppLogger info
+INFO: [LOGIN_START] Login attempt received.
+May 02, 2026 2:24:30 AM util.AppLogger info
+INFO: [CAPTCHA_PASSED] CAPTCHA validated successfully.
+May 02, 2026 2:24:30 AM util.AppLogger info
+INFO: [DB_LOOKUP] Querying DB for username: RJON
+May 02, 2026 2:24:30 AM util.AppLogger info
+INFO: [DECRYPT_SUCCESS] Password decrypted successfully.
+May 02, 2026 2:24:30 AM util.AppLogger info
+INFO: [LOGIN_SUCCESS] User 'RJON' authenticated successfully. Role: admin
+May 02, 2026 2:24:30 AM util.AppLogger info
+INFO: [LOGIN_END] Login process complete.
+May 02, 2026 2:24:47 AM util.AppLogger info
+INFO: [ADMIN_UPDATE] User updated Bryan | Role: guest
+May 02, 2026 2:25:04 AM util.AppLogger info
+INFO: [LOGIN_START] Login attempt received.
+May 02, 2026 2:25:04 AM util.AppLogger info
+INFO: [CAPTCHA_PASSED] CAPTCHA validated successfully.
+May 02, 2026 2:25:04 AM util.AppLogger info
+INFO: [DB_LOOKUP] Querying DB for username: BRYAN
+May 02, 2026 2:25:04 AM util.AppLogger warn
+WARNING: [AUTH_FAILED] Username not found: BRYAN
+May 02, 2026 2:25:13 AM util.AppLogger info
+INFO: [LOGIN_START] Login attempt received.
+May 02, 2026 2:25:13 AM util.AppLogger info
+INFO: [CAPTCHA_PASSED] CAPTCHA validated successfully.
+May 02, 2026 2:25:13 AM util.AppLogger info
+INFO: [DB_LOOKUP] Querying DB for username: BRYAN
+May 02, 2026 2:25:13 AM util.AppLogger warn
+WARNING: [AUTH_FAILED] Username not found: BRYAN
+May 02, 2026 2:25:23 AM util.AppLogger info
+INFO: [LOGIN_START] Login attempt received.
+May 02, 2026 2:25:23 AM util.AppLogger info
+INFO: [CAPTCHA_PASSED] CAPTCHA validated successfully.
+May 02, 2026 2:25:23 AM util.AppLogger info
+INFO: [DB_LOOKUP] Querying DB for username: RJON
+May 02, 2026 2:25:23 AM util.AppLogger info
+INFO: [DECRYPT_SUCCESS] Password decrypted successfully.
+May 02, 2026 2:25:23 AM util.AppLogger info
+INFO: [LOGIN_SUCCESS] User 'RJON' authenticated successfully. Role: admin
+May 02, 2026 2:25:23 AM util.AppLogger info
+INFO: [LOGIN_END] Login process complete.
+May 02, 2026 2:25:40 AM util.AppLogger info
+INFO: [LOGIN_START] Login attempt received.
+May 02, 2026 2:25:40 AM util.AppLogger info
+INFO: [CAPTCHA_PASSED] CAPTCHA validated successfully.
+May 02, 2026 2:25:40 AM util.AppLogger info
+INFO: [DB_LOOKUP] Querying DB for username: Bryan
+May 02, 2026 2:25:40 AM util.AppLogger info
+INFO: [DECRYPT_SUCCESS] Password decrypted successfully.
+May 02, 2026 2:25:40 AM util.AppLogger info
+INFO: [LOGIN_SUCCESS] User 'Bryan' authenticated successfully. Role: guest
+May 02, 2026 2:25:40 AM util.AppLogger info
+INFO: [LOGIN_END] Login process complete.
+May 02, 2026 2:25:53 AM util.AppLogger info
+INFO: [LOGIN_START] Login attempt received.
+May 02, 2026 2:25:53 AM util.AppLogger info
+INFO: [CAPTCHA_PASSED] CAPTCHA validated successfully.
+May 02, 2026 2:25:53 AM util.AppLogger info
+INFO: [DB_LOOKUP] Querying DB for username: RJON
+May 02, 2026 2:25:53 AM util.AppLogger info
+INFO: [DECRYPT_SUCCESS] Password decrypted successfully.
+May 02, 2026 2:25:53 AM util.AppLogger info
+INFO: [LOGIN_SUCCESS] User 'RJON' authenticated successfully. Role: admin
+May 02, 2026 2:25:53 AM util.AppLogger info
+INFO: [LOGIN_END] Login process complete.
+May 02, 2026 2:26:00 AM util.AppLogger info
+INFO: [ADMIN_UPDATE] User updated admin1 | Role: guest
+May 02, 2026 2:26:15 AM util.AppLogger info
+INFO: [LOGIN_START] Login attempt received.
+May 02, 2026 2:26:15 AM util.AppLogger info
+INFO: [CAPTCHA_PASSED] CAPTCHA validated successfully.
+May 02, 2026 2:26:15 AM util.AppLogger info
+INFO: [DB_LOOKUP] Querying DB for username: admin1
+May 02, 2026 2:26:15 AM util.AppLogger info
+INFO: [DECRYPT_SUCCESS] Password decrypted successfully.
+May 02, 2026 2:26:15 AM util.AppLogger info
+INFO: [LOGIN_SUCCESS] User 'admin1' authenticated successfully. Role: guest
+May 02, 2026 2:26:15 AM util.AppLogger info
+INFO: [LOGIN_END] Login process complete.
+May 02, 2026 2:28:18 AM util.AppLogger info
+INFO: [LOGIN_START] Login attempt received.
+May 02, 2026 2:28:18 AM util.AppLogger info
+INFO: [CAPTCHA_PASSED] CAPTCHA validated successfully.
+May 02, 2026 2:28:18 AM util.AppLogger info
+INFO: [DB_LOOKUP] Querying DB for username: admin2
+May 02, 2026 2:28:18 AM util.AppLogger info
+INFO: [DECRYPT_SUCCESS] Password decrypted successfully.
+May 02, 2026 2:28:18 AM util.AppLogger info
+INFO: [LOGIN_SUCCESS] User 'admin2' authenticated successfully. Role: admin
+May 02, 2026 2:28:18 AM util.AppLogger info
+INFO: [LOGIN_END] Login process complete.
+May 02, 2026 2:28:33 AM util.AppLogger info
+INFO: [ADMIN_UPDATE] User updated admin2 | Role: guest
+May 02, 2026 2:31:08 AM util.AppLogger info
+INFO: [LOGIN_START] Login attempt received.
+May 02, 2026 2:31:08 AM util.AppLogger info
+INFO: [CAPTCHA_PASSED] CAPTCHA validated successfully.
+May 02, 2026 2:31:08 AM util.AppLogger info
+INFO: [DB_LOOKUP] Querying DB for username: admin3
+May 02, 2026 2:31:08 AM util.AppLogger info
+INFO: [DECRYPT_SUCCESS] Password decrypted successfully.
+May 02, 2026 2:31:08 AM util.AppLogger info
+INFO: [LOGIN_SUCCESS] User 'admin3' authenticated successfully. Role: admin
+May 02, 2026 2:31:08 AM util.AppLogger info
+INFO: [LOGIN_END] Login process complete.
+May 02, 2026 2:31:13 AM util.AppLogger info
+INFO: [ADMIN_UPDATE] User updated: admin3 | Role: guest
+May 02, 2026 2:31:59 AM util.AppLogger info
+INFO: [LOGIN_START] Login attempt received.
+May 02, 2026 2:31:59 AM util.AppLogger info
+INFO: [CAPTCHA_PASSED] CAPTCHA validated successfully.
+May 02, 2026 2:31:59 AM util.AppLogger info
+INFO: [DB_LOOKUP] Querying DB for username: admin4
+May 02, 2026 2:31:59 AM util.AppLogger info
+INFO: [DECRYPT_SUCCESS] Password decrypted successfully.
+May 02, 2026 2:31:59 AM util.AppLogger info
+INFO: [LOGIN_SUCCESS] User 'admin4' authenticated successfully. Role: admin
+May 02, 2026 2:31:59 AM util.AppLogger info
+INFO: [LOGIN_END] Login process complete.
+May 02, 2026 2:32:07 AM util.AppLogger info
+INFO: [ADMIN_UPDATE] User updated: admin1 | Role: admin
+May 02, 2026 2:32:07 AM util.AppLogger info
+INFO: [ADMIN_UPDATE] User updated: admin2 | Role: guest
+May 02, 2026 2:32:10 AM util.AppLogger info
+INFO: [ADMIN_UPDATE] User updated: admin2 | Role: admin
+May 02, 2026 2:32:12 AM util.AppLogger info
+INFO: [ADMIN_UPDATE] User updated: admin3 | Role: admin
+May 02, 2026 2:32:16 AM util.AppLogger info
+INFO: [ADMIN_UPDATE] User updated: admin4 | Role: guest
+May 02, 2026 2:57:28 AM util.AppLogger info
+INFO: [LOGIN_START] Login attempt received.
+May 02, 2026 2:57:28 AM util.AppLogger info
+INFO: [CAPTCHA_PASSED] CAPTCHA validated successfully.
+May 02, 2026 2:57:28 AM util.AppLogger info
+INFO: [DB_LOOKUP] Querying DB for username: RJON
+May 02, 2026 2:57:28 AM util.AppLogger info
+INFO: [DECRYPT_SUCCESS] Password decrypted successfully.
+May 02, 2026 2:57:28 AM util.AppLogger info
+INFO: [LOGIN_SUCCESS] User 'RJON' authenticated successfully. Role: admin
+May 02, 2026 2:57:28 AM util.AppLogger info
+INFO: [LOGIN_END] Login process complete.
+May 02, 2026 3:04:53 AM util.AppLogger info
+INFO: [LOGIN_START] Login attempt received.
+May 02, 2026 3:04:53 AM util.AppLogger info
+INFO: [CAPTCHA_PASSED] CAPTCHA validated successfully.
+May 02, 2026 3:04:53 AM util.AppLogger info
+INFO: [DB_LOOKUP] Querying DB for username: RJON
+May 02, 2026 3:04:53 AM util.AppLogger info
+INFO: [DECRYPT_SUCCESS] Password decrypted successfully.
+May 02, 2026 3:04:53 AM util.AppLogger info
+INFO: [LOGIN_SUCCESS] User 'RJON' authenticated successfully. Role: admin
+May 02, 2026 3:04:53 AM util.AppLogger info
+INFO: [LOGIN_END] Login process complete.
+May 02, 2026 3:08:58 AM util.AppLogger info
+INFO: [LOGIN_START] Login attempt received.
+May 02, 2026 3:08:58 AM util.AppLogger info
+INFO: [CAPTCHA_PASSED] CAPTCHA validated successfully.
+May 02, 2026 3:08:58 AM util.AppLogger info
+INFO: [DB_LOOKUP] Querying DB for username: RJON
+May 02, 2026 3:08:58 AM util.AppLogger info
+INFO: [DECRYPT_SUCCESS] Password decrypted successfully.
+May 02, 2026 3:08:58 AM util.AppLogger info
+INFO: [LOGIN_SUCCESS] User 'RJON' authenticated successfully. Role: admin
+May 02, 2026 3:08:58 AM util.AppLogger info
+INFO: [LOGIN_END] Login process complete.
+May 02, 2026 3:09:58 AM util.AppLogger info
+INFO: [LOGIN_START] Login attempt received.
+May 02, 2026 3:09:58 AM util.AppLogger info
+INFO: [CAPTCHA_PASSED] CAPTCHA validated successfully.
+May 02, 2026 3:09:58 AM util.AppLogger info
+INFO: [DB_LOOKUP] Querying DB for username: admin1
+May 02, 2026 3:09:58 AM util.AppLogger info
+INFO: [DECRYPT_SUCCESS] Password decrypted successfully.
+May 02, 2026 3:09:58 AM util.AppLogger info
+INFO: [LOGIN_SUCCESS] User 'admin1' authenticated successfully. Role: admin
+May 02, 2026 3:09:58 AM util.AppLogger info
+INFO: [LOGIN_END] Login process complete.
+May 02, 2026 3:12:46 AM util.AppLogger info
+INFO: [LOGIN_START] Login attempt received.
+May 02, 2026 3:12:46 AM util.AppLogger info
+INFO: [CAPTCHA_PASSED] CAPTCHA validated successfully.
+May 02, 2026 3:12:46 AM util.AppLogger info
+INFO: [DB_LOOKUP] Querying DB for username: RJON
+May 02, 2026 3:12:46 AM util.AppLogger info
+INFO: [DECRYPT_SUCCESS] Password decrypted successfully.
+May 02, 2026 3:12:46 AM util.AppLogger info
+INFO: [LOGIN_SUCCESS] User 'RJON' authenticated successfully. Role: admin
+May 02, 2026 3:12:46 AM util.AppLogger info
+INFO: [LOGIN_END] Login process complete.
+May 02, 2026 3:32:25 AM util.AppLogger info
+INFO: [LOGIN_START] Login attempt received.
+May 02, 2026 3:32:25 AM util.AppLogger warn
+WARNING: [CAPTCHA_FAILED] CAPTCHA failed. Attempt 1/3. Retrying.
+May 02, 2026 3:32:36 AM util.AppLogger info
+INFO: [LOGIN_START] Login attempt received.
+May 02, 2026 3:32:36 AM util.AppLogger info
+INFO: [CAPTCHA_PASSED] CAPTCHA validated successfully.
+May 02, 2026 3:32:36 AM util.AppLogger info
+INFO: [DB_LOOKUP] Querying DB for username: Bryan
+May 02, 2026 3:32:36 AM util.AppLogger info
+INFO: [DECRYPT_SUCCESS] Password decrypted successfully.
+May 02, 2026 3:32:36 AM util.AppLogger info
+INFO: [LOGIN_SUCCESS] User 'Bryan' authenticated successfully. Role: guest
+May 02, 2026 3:32:36 AM util.AppLogger info
+INFO: [LOGIN_END] Login process complete.
+May 02, 2026 3:32:40 AM util.AppLogger info
+INFO: [REPORT_GENERATE] User 'Bryan' generating guest report.
+May 02, 2026 3:32:53 AM util.AppLogger info
+INFO: [LOGIN_START] Login attempt received.
+May 02, 2026 3:32:53 AM util.AppLogger info
+INFO: [CAPTCHA_PASSED] CAPTCHA validated successfully.
+May 02, 2026 3:32:53 AM util.AppLogger info
+INFO: [DB_LOOKUP] Querying DB for username: RJON
+May 02, 2026 3:32:53 AM util.AppLogger info
+INFO: [DECRYPT_SUCCESS] Password decrypted successfully.
+May 02, 2026 3:32:53 AM util.AppLogger info
+INFO: [LOGIN_SUCCESS] User 'RJON' authenticated successfully. Role: admin
+May 02, 2026 3:32:53 AM util.AppLogger info
+INFO: [LOGIN_END] Login process complete.
+May 02, 2026 3:32:54 AM util.AppLogger info
+INFO: [REPORT_GENERATE] User 'RJON' generating admin report.
+May 02, 2026 3:17:49 PM util.AppLogger info
+INFO: [LOGIN_START] Login attempt received.
+May 02, 2026 3:17:49 PM util.AppLogger info
+INFO: [CAPTCHA_PASSED] CAPTCHA validated successfully.
+May 02, 2026 3:17:49 PM util.AppLogger info
+INFO: [DB_LOOKUP] Querying DB for username: test
+May 02, 2026 3:17:49 PM util.AppLogger info
+INFO: [DECRYPT_SUCCESS] Password decrypted successfully.
+May 02, 2026 3:17:49 PM util.AppLogger info
+INFO: [LOGIN_SUCCESS] User 'test' authenticated successfully. Role: admin
+May 02, 2026 3:17:49 PM util.AppLogger info
+INFO: [LOGIN_END] Login process complete.
+May 02, 2026 3:18:48 PM util.AppLogger info
+INFO: [LOGIN_START] Login attempt received.
+May 02, 2026 3:18:48 PM util.AppLogger info
+INFO: [CAPTCHA_PASSED] CAPTCHA validated successfully.
+May 02, 2026 3:18:48 PM util.AppLogger info
+INFO: [DB_LOOKUP] Querying DB for username: test
+May 02, 2026 3:18:48 PM util.AppLogger info
+INFO: [DECRYPT_SUCCESS] Password decrypted successfully.
+May 02, 2026 3:18:48 PM util.AppLogger info
+INFO: [LOGIN_SUCCESS] User 'test' authenticated successfully. Role: guest
+May 02, 2026 3:18:48 PM util.AppLogger info
+INFO: [LOGIN_END] Login process complete.
+May 02, 2026 3:19:16 PM util.AppLogger info
+INFO: [LOGIN_START] Login attempt received.
+May 02, 2026 3:19:16 PM util.AppLogger info
+INFO: [CAPTCHA_PASSED] CAPTCHA validated successfully.
+May 02, 2026 3:19:16 PM util.AppLogger info
+INFO: [DB_LOOKUP] Querying DB for username: RJON
+May 02, 2026 3:19:16 PM util.AppLogger info
+INFO: [DECRYPT_SUCCESS] Password decrypted successfully.
+May 02, 2026 3:19:16 PM util.AppLogger info
+INFO: [LOGIN_SUCCESS] User 'RJON' authenticated successfully. Role: admin
+May 02, 2026 3:19:16 PM util.AppLogger info
+INFO: [LOGIN_END] Login process complete.
+May 02, 2026 3:20:46 PM util.AppLogger info
+INFO: [LOGIN_START] Login attempt received.
+May 02, 2026 3:20:46 PM util.AppLogger info
+INFO: [CAPTCHA_PASSED] CAPTCHA validated successfully.
+May 02, 2026 3:20:46 PM util.AppLogger info
+INFO: [DB_LOOKUP] Querying DB for username: CICS
+May 02, 2026 3:20:46 PM util.AppLogger info
+INFO: [DECRYPT_SUCCESS] Password decrypted successfully.
+May 02, 2026 3:20:46 PM util.AppLogger info
+INFO: [LOGIN_SUCCESS] User 'CICS' authenticated successfully. Role: admin
+May 02, 2026 3:20:46 PM util.AppLogger info
+INFO: [LOGIN_END] Login process complete.
