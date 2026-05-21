@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app version="2.5" xmlns="http://java.sun.com/xml/ns/javaee" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://java.sun.com/xml/ns/javaee http://java.sun.com/xml/ns/javaee/web-app_2_5.xsd">
+    <!-- Header: Application Name -->
+    <context-param>
+        <param-name>appTitle</param-name>
+        <param-value>ACtive Learning Inc.</param-value>
+    </context-param>
+    <!-- Encryption -->
+    <context-param>
+        <param-name>cipherAlgorithm</param-name>
+        <param-value>AES/CBC/PKCS5Padding</param-value>
+    </context-param>
+    <context-param>
+        <param-name>encryptionSecretKey</param-name>
+        <param-value>OypQ1FoS2PpTV51/kyymAz1Q/bMV5x/7wibcR1R8wcw=</param-value>
+    </context-param>
+    <!-- Captcha Configuration -->
+    <context-param>
+        <param-name>captchaLength</param-name>
+        <param-value>5</param-value>
+    </context-param>
+    <context-param>
+        <param-name>captchaAlphabet</param-name>
+        <param-value>ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789</param-value>
+    </context-param>
+    
+    <!-- Authentication Errors -->
+    <error-page>
+        <exception-type>exceptions.AuthenticationException</exception-type>
+        <location>/error/error_auth.jsp</location>
+    </error-page>
+
+    <!-- Invalid Session Errors -->
+    <error-page>
+        <exception-type>exceptions.InvalidSessionException</exception-type>
+        <location>/error/error_session.jsp</location>
+    </error-page>
+
+    <!-- Forbidden Access -->
+    <error-page>
+        <error-code>403</error-code>
+        <location>/error/error_session.jsp</location>
+    </error-page>
+
+    <!-- Page Not Found -->
+    <error-page>
+        <error-code>404</error-code>
+        <location>/error/404.jsp</location>
+    </error-page>
+
+    <!-- Internal Server Error -->
+    <error-page>
+        <error-code>500</error-code>
+        <location>/error/errorGeneric.jsp</location>
+    </error-page>
+
+    <!-- Catch-All Fallback -->
+    <error-page>
+        <exception-type>java.lang.Throwable</exception-type>
+        <location>/error/errorGeneric.jsp</location>
+    </error-page>
+
+    <!-- Servlets -->
+    <servlet>
+        <servlet-name>LoginServlet</servlet-name>
+        <servlet-class>controllers.LoginServlet</servlet-class>
+    </servlet>
+    <servlet>
+        <servlet-name>CaptchaServlet</servlet-name>
+        <servlet-class>controllers.CaptchaServlet</servlet-class>
+    </servlet>
+    <servlet>
+        <servlet-name>LogoutServlet</servlet-name>
+        <servlet-class>controllers.LogoutServlet</servlet-class>
+    </servlet>
+    <servlet>
+        <servlet-name>CaptchaGeneratorServlet</servlet-name>
+        <servlet-class>controllers.CaptchaGeneratorServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>LoginServlet</servlet-name>
+        <url-pattern>/LoginServlet</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>CaptchaServlet</servlet-name>
+        <url-pattern>/CaptchaServlet</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>LogoutServlet</servlet-name>
+        <url-pattern>/LogoutServlet</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>CaptchaGeneratorServlet</servlet-name>
+        <url-pattern>/CaptchaGeneratorServlet</url-pattern>
+    </servlet-mapping>
+    <session-config>
+        <session-timeout>
+            5
+        </session-timeout>
+    </session-config>
+    <welcome-file-list>
+        <welcome-file>/views/index.jsp</welcome-file>
+    </welcome-file-list>
+</web-app>
