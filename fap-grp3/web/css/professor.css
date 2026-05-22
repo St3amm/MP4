@@ -1,0 +1,745 @@
+/* ==========================================
+   Global Environment & Sub-aquatic Workspace Base
+   ========================================== */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    background: radial-gradient(circle at 50% 0%, #1e3a8a, #0f172a);
+    background-attachment: fixed;
+    color: #f5f5f7;
+    height: 100vh; 
+    min-height: 100vh;
+    box-sizing: border-box;
+    position: relative;
+    overflow: hidden; 
+}
+
+body::before {
+    content: '';
+    position: absolute;
+    top: -30%;
+    right: -30%;
+    width: 180%;
+    height: 180%;
+    z-index: 0;
+    pointer-events: none;
+    background: repeating-linear-gradient(
+        135deg,
+        rgba(56, 189, 248, 0.0) 0px,
+        rgba(56, 189, 248, 0.02) 40px,
+        rgba(255, 255, 255, 0.05) 80px,
+        rgba(56, 189, 248, 0.02) 120px,
+        rgba(56, 189, 248, 0.0) 160px
+    );
+    -webkit-mask-image: radial-gradient(circle at 85% 15%, black 0%, transparent 60%);
+    mask-image: radial-gradient(circle at 85% 15%, black 0%, transparent 60%);
+    transform-origin: 85% 15%;
+    animation: dashboardOceanShimmer 25s ease-in-out infinite alternate;
+}
+
+@keyframes dashboardOceanShimmer {
+    0% { transform: rotate(-2deg) scale(1); opacity: 0.6; }
+    100% { transform: rotate(4deg) scale(1.05); opacity: 0.8; }
+}
+
+/* Water Ripple Effect */
+.bg-water-ripple {
+    position: absolute;
+    border: 2px solid rgba(56, 189, 248, 0.35);
+    background: radial-gradient(circle, rgba(56, 189, 248, 0.08) 0%, rgba(0,0,0,0) 70%);
+    border-radius: 50%;
+    pointer-events: none;
+    transform: translate(-50%, -50%);
+    animation: appWaterWavePhysics 1.2s cubic-bezier(0.1, 0.8, 0.3, 1) forwards;
+    z-index: 9999;
+}
+
+@keyframes appWaterWavePhysics {
+    0% { width: 0px; height: 0px; opacity: 1; }
+    100% { width: 500px; height: 500px; opacity: 0; border-color: rgba(30, 64, 175, 0); }
+}
+
+/* ==========================================
+   Structural Layout Architecture
+   ========================================== */
+.dashboard-container {
+    display: flex;
+    position: absolute;
+    z-index: 10;
+    top: 60px;    
+    bottom: 40px; 
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    max-width: 1400px;
+    padding: 20px;
+    gap: 24px;
+    box-sizing: border-box;
+    align-items: stretch;
+}
+
+.sidebar-panel {
+    flex: 0 0 260px;
+    background: rgba(255, 255, 255, 0.04);
+    -webkit-backdrop-filter: blur(30px);
+    backdrop-filter: blur(30px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 28px; 
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+}
+
+.main-content-hub {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    box-sizing: border-box;
+    position: relative;
+}
+
+/* ==========================================
+   Sidebar Navigation Component Styling
+   ========================================== */
+.menu-header {
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: #8a99ad;
+    margin-bottom: 20px;
+    padding-left: 12px;
+}
+
+.nav-links {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.nav-item {
+    display: flex;
+    align-items: center;
+    color: #ccd7e4;
+    text-decoration: none;
+    padding: 12px 16px;
+    font-size: 0.95rem;
+    font-weight: 500;
+    border-radius: 14px;
+    transition: all 0.25s ease;
+    box-sizing: border-box;
+    gap: 12px;
+}
+
+.nav-item:hover {
+    background: rgba(255, 255, 255, 0.08);
+    color: #ffffff;
+    padding-left: 20px; 
+}
+
+.nav-item.active {
+    background: rgba(0, 102, 204, 0.25);
+    border: 1px solid rgba(56, 189, 248, 0.3);
+    color: #38bdf8;
+    font-weight: 600;
+}
+
+.profile-anchor-wrapper {
+    margin-top: auto; 
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.profile-link {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    width: 100%;
+    justify-content: flex-start !important;
+}
+
+.profile-avatar {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    object-fit: cover;
+    background-color: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    display: block;
+}
+
+.profile-text {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* ==========================================
+   Content Header Subbar
+   ========================================== */
+.content-header-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.06);
+    -webkit-backdrop-filter: blur(30px);
+    backdrop-filter: blur(30px);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 28px 28px 12px 12px; 
+    padding: 18px 30px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.welcome-banner {
+    margin: 0;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #ffffff;
+    letter-spacing: -0.01em;
+}
+
+.header-action-controls {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.semester-select {
+    background: rgba(0, 0, 0, 0.25);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 16px;
+    color: #ffffff;
+    padding: 10px 16px;
+    font-size: 0.85rem;
+    font-weight: 500;
+    outline: none;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.semester-select:focus, .semester-select:hover {
+    border-color: #38bdf8;
+    background: rgba(0, 0, 0, 0.4);
+}
+
+.datetime-capsule {
+    background: rgba(255, 255, 255, 0.85);
+    color: #1d1d1f;
+    padding: 10px 20px;
+    border-radius: 16px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* ==========================================
+   Dashboard Information Module Cards
+   ========================================== */
+.dashboard-module-card {
+    background: rgba(255, 255, 255, 0.03);
+    -webkit-backdrop-filter: blur(35px);
+    backdrop-filter: blur(35px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 24px;
+    padding: 24px 30px;
+    box-sizing: border-box;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.dashboard-module-card:hover {
+    border-color: rgba(56, 189, 248, 0.25);
+    transform: translateY(-2px);
+}
+
+.border-top-curve { border-radius: 12px 12px 24px 24px; }
+
+.card-title {
+    margin: 0 0 6px 0;
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: #ffffff;
+    letter-spacing: 0.02em;
+}
+
+.card-subtitle {
+    margin: 0 0 15px 0;
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: #8a99ad;
+}
+
+.module-placeholder-content {
+    min-height: 100px;
+    border: 1px dashed rgba(255, 255, 255, 0.08);
+    border-radius: 16px;
+    background: rgba(0, 0, 0, 0.1);
+    padding: 15px;
+}
+
+.view-hidden { display: none !important; }
+
+/* ==========================================
+   Course Drilldown Workspace Specifics
+   ========================================== */
+.courses-grid-matrix {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 24px;
+    width: 100%;
+}
+
+.course-code-badge {
+    background: rgba(56, 189, 248, 0.12);
+    border: 1px solid rgba(56, 189, 248, 0.2);
+    padding: 4px 10px;
+    border-radius: 10px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: #38bdf8;
+    text-transform: uppercase;
+}
+
+.course-workspace-header-card {
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 24px;
+    padding: 20px 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.course-back-btn {
+    align-self: flex-start;
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    color: #ccd7e4;
+    font-size: 0.8rem;
+    font-weight: 600;
+    padding: 8px 16px;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.course-back-btn:hover {
+    background: rgba(255, 255, 255, 0.05);
+    color: #ffffff;
+}
+
+.course-header-meta {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.course-title-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.workspace-course-title {
+    margin: 0;
+    font-size: 1.6rem;
+    font-weight: 800;
+    color: #ffffff;
+}
+
+.btn-edit-course {
+    background: rgba(56, 189, 248, 0.15);
+    border: 1px solid rgba(56, 189, 248, 0.4);
+    color: #38bdf8;
+    padding: 8px 18px;
+    border-radius: 12px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.btn-edit-course:hover {
+    background: rgba(56, 189, 248, 0.3);
+    color: #ffffff;
+    border-color: rgba(56, 189, 248, 0.6);
+    transform: translateY(-1px);
+    box-shadow: 0 6px 15px rgba(56, 189, 248, 0.2);
+}
+
+.course-workspace-tab-bar {
+    display: flex;
+    gap: 8px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    padding-bottom: 4px;
+}
+
+.workspace-tab-btn {
+    background: transparent;
+    border: none;
+    color: #8a99ad;
+    font-size: 0.85rem;
+    font-weight: 600;
+    padding: 10px 14px;
+    cursor: pointer;
+    position: relative;
+    transition: color 0.2s ease;
+}
+
+.workspace-tab-btn:hover { color: #ffffff; }
+.workspace-tab-btn.active-tab { color: #38bdf8; }
+
+.workspace-tab-btn.active-tab::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background: #38bdf8;
+    border-radius: 2px;
+}
+
+.workspace-pane-body {
+    flex: 1;
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px dashed rgba(255, 255, 255, 0.06);
+    border-radius: 20px;
+    padding: 20px;
+    box-sizing: border-box;
+    overflow-y: auto;
+    max-height: calc(100vh - 380px);
+}
+
+.workspace-pane-hidden { display: none !important; }
+
+/* ==========================================
+   Grades Matrix & Tables inside Workspace
+   ========================================== */
+.grades-matrix {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    margin-top: 15px;
+}
+
+.grades-matrix th {
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: #8a99ad;
+    text-transform: uppercase;
+    padding: 14px 16px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.grades-matrix td {
+    padding: 16px;
+    font-size: 0.95rem;
+    color: #ccd7e4;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+}
+
+.grades-matrix tbody tr:hover td {
+    background: rgba(255, 255, 255, 0.03);
+    color: #ffffff;
+}
+
+.col-center { text-align: center; }
+
+/* Buttons inside Forms */
+.add-task-trigger, .btn-submit {
+    background: #0066cc;
+    color: #ffffff;
+    border: none;
+    font-size: 0.85rem;
+    font-weight: 600;
+    padding: 10px 20px;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    box-shadow: 0 4px 12px rgba(0, 102, 204, 0.3);
+}
+
+.add-task-trigger:hover, .btn-submit:hover {
+    background: #0052a3;
+    transform: translateY(-1px);
+}
+
+.btn-cancel {
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    color: #ccd7e4;
+    padding: 10px 18px;
+    border-radius: 12px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-cancel:hover { background: rgba(255, 255, 255, 0.05); color: #ffffff; }
+
+/* ==========================================
+   To Do List Kanban Matrix Board Layout
+   ========================================== */
+.todo-board-matrix {
+    display: flex;
+    flex: 1;
+    gap: 16px;
+    width: 100%;
+}
+
+.todo-column {
+    flex: 1;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 20px;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+}
+
+.column-header {
+    font-size: 0.9rem;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 16px;
+    text-transform: uppercase;
+}
+
+.indicator-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+.task-count {
+    font-size: 0.75rem;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 2px 8px;
+    border-radius: 10px;
+    margin-left: auto;
+    color: #8a99ad;
+}
+
+.col-custom .indicator-dot { background: #10b981; }
+.col-custom .column-header { color: #34d399; }
+
+.todo-task-container {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.todo-empty-state {
+    font-size: 0.85rem;
+    color: #8a99ad;
+    text-align: center;
+    padding: 30px 10px;
+    border: 1px dashed rgba(255, 255, 255, 0.05);
+    border-radius: 12px;
+}
+
+.task-card {
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 16px;
+    padding: 14px;
+}
+
+.card-personal-item { border-left: 4px solid #10b981; }
+
+/* ==========================================
+   System Modals (Task, Report, Tickets, Edit Course)
+   ========================================== */
+.modal-overlay {
+    position: fixed;
+    top: 0; left: 0; width: 100vw; height: 100vh;
+    background: rgba(15, 23, 42, 0.6);
+    backdrop-filter: blur(8px);
+    z-index: 99999;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s ease;
+}
+
+.modal-visible {
+    opacity: 1 !important;
+    pointer-events: auto !important;
+}
+
+.modal-surface {
+    background: rgba(30, 41, 59, 0.95);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+    border-radius: 24px;
+    width: 100%;
+    max-width: 420px;
+    padding: 24px;
+    transform: scale(0.95);
+    transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.modal-visible .modal-surface { transform: scale(1); }
+
+.modal-surface h3 { margin: 0 0 20px 0; font-size: 1.15rem; font-weight: 700; }
+.modal-bio-text { margin: -4px 0 20px 0; font-size: 0.85rem; color: #8a99ad; line-height: 1.5; }
+.report-modal-surface, .support-modal-surface { max-width: 550px !important; width: 90%; }
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-bottom: 16px;
+}
+
+.form-group label {
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: #8a99ad;
+    text-transform: uppercase;
+}
+
+.form-group input, .form-group textarea, input[type="datetime-local"] {
+    background: rgba(0, 0, 0, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    padding: 10px 14px;
+    color: #ffffff;
+    font-size: 0.88rem;
+    font-family: inherit;
+    outline: none;
+    transition: border-color 0.2s ease;
+}
+
+.form-group input:focus, .form-group textarea:focus { border-color: #0066cc; }
+
+.form-row-split {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    width: 100%;
+}
+
+.form-row-split .form-group {
+    flex: 1 1 200px;
+    margin-bottom: 20px;
+}
+
+.modal-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 24px;
+}
+
+/* ==========================================
+   Profile Management Workspace Layout
+   ========================================== */
+.profile-card-layout {
+    display: flex;
+    gap: 32px;
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    border-radius: 24px;
+    padding: 32px;
+    margin-top: 10px;
+    align-items: flex-start;
+}
+
+.profile-left-panel {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 240px;
+    flex-shrink: 0;
+}
+
+.avatar-preview-wrapper {
+    position: relative;
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 3px solid rgba(56, 189, 248, 0.2);
+    background: #111827;
+    margin-bottom: 16px;
+}
+
+#avatarDisplayFrame { width: 100%; height: 100%; object-fit: cover; }
+
+.avatar-edit-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.65);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+    opacity: 0;
+    transition: opacity 0.2s ease;
+}
+
+.avatar-preview-wrapper:hover .avatar-edit-overlay { opacity: 1; }
+#avatarFileInput { display: none; }
+.upload-hint-caption { font-size: 0.75rem; color: #8a99ad; line-height: 1.5; margin: 0; }
+
+.profile-right-panel {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.profile-field-heading {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: #8a99ad;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+}
+
+.profile-static-username {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #38bdf8;
+    background: rgba(56, 189, 248, 0.06);
+    border: 1px dashed rgba(56, 189, 248, 0.2);
+    padding: 10px 16px;
+    border-radius: 12px;
+    display: inline-block;
+}
+
+#profileBioInput {
+    width: 100%;
+    min-height: 120px;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 14px;
+    padding: 14px;
+    color: #ffffff;
+    font-size: 0.95rem;
+    font-family: inherit;
+    resize: vertical;
+}
+
+#profileBioInput:focus { border-color: #38bdf8; background: rgba(255, 255, 255, 0.06); }
+.profile-actions-row { display: flex; justify-content: flex-end; margin-top: 10px; }

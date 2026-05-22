@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/bryan%20flores/Documents/NetBeansProjects/fap-grp3/src/java/controllers/CaptchaGeneratorServlet.java</file>
+            <file>file:/C:/Users/bryan%20flores/Documents/NetBeansProjects/fap-grp3/src/java/controllers/LoginServlet.java</file>
+            <file>file:/C:/Users/bryan%20flores/Documents/NetBeansProjects/fap-grp3/src/java/controllers/LogoutServlet.java</file>
+            <file>file:/C:/Users/bryan%20flores/Documents/NetBeansProjects/fap-grp3/src/java/utils/PasswordMigrator.java</file>
+            <file>file:/C:/Users/bryan%20flores/Documents/NetBeansProjects/fap-grp3/web/WEB-INF/web.xml</file>
+            <file>file:/C:/Users/bryan%20flores/Documents/NetBeansProjects/fap-grp3/src/java/exceptions/InvalidSessionException.java</file>
+            <file>file:/C:/Users/bryan%20flores/Documents/NetBeansProjects/fap-grp3/src/java/exceptions/InvalidEmailException.java</file>
+            <file>file:/C:/Users/bryan%20flores/Documents/NetBeansProjects/fap-grp3/src/java/exceptions/AuthenticationException.java</file>
+        </group>
+    </open-files>
+</project-private>
