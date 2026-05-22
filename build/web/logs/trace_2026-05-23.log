@@ -1,0 +1,2 @@
+[2026-05-23 02:24:01] AUDIT | User: prof01 | Module: LoginServlet | Activity: User logged in successfully
+[2026-05-23 02:24:24] AUDIT | User: prof01 | Module: LogoutServlet | Activity: User logged out successfully

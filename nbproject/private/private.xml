@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/bryan%20flores/Documents/NetBeansProjects/fap-grp3/src/java/config/DerbyConnection.java</file>
+            <file>file:/C:/Users/bryan%20flores/Documents/NetBeansProjects/fap-grp3/web/views/adminDashboard.jsp</file>
+            <file>file:/C:/Users/bryan%20flores/Documents/NetBeansProjects/fap-grp3/src/java/config/MySQLConnection.java</file>
+            <file>file:/C:/Users/bryan%20flores/Documents/NetBeansProjects/fap-grp3/src/java/controllers/CaptchaServlet.java</file>
+            <file>file:/C:/Users/bryan%20flores/Documents/NetBeansProjects/fap-grp3/web/views/professorDashboard.jsp</file>
+            <file>file:/C:/Users/bryan%20flores/Documents/NetBeansProjects/fap-grp3/src/java/dao/UserDAO.java</file>
+            <file>file:/C:/Users/bryan%20flores/Documents/NetBeansProjects/fap-grp3/src/java/exceptions/InvalidEmailException.java</file>
+            <file>file:/C:/Users/bryan%20flores/Documents/NetBeansProjects/fap-grp3/src/java/models/User.java</file>
+            <file>file:/C:/Users/bryan%20flores/Documents/NetBeansProjects/fap-grp3/src/java/config/PostgreSQLConnection.java</file>
+            <file>file:/C:/Users/bryan%20flores/Documents/NetBeansProjects/fap-grp3/src/java/dao/CourseDAO.java</file>
+            <file>file:/C:/Users/bryan%20flores/Documents/NetBeansProjects/fap-grp3/src/java/controllers/LoginServlet.java</file>
+            <file>file:/C:/Users/bryan%20flores/Documents/NetBeansProjects/fap-grp3/web/WEB-INF/web.xml</file>
+            <file>file:/C:/Users/bryan%20flores/Documents/NetBeansProjects/fap-grp3/src/java/controllers/ReportServlet.java</file>
+        </group>
+    </open-files>
+</project-private>
